@@ -408,6 +408,51 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Mariah Carey',
 			song : 'All I Want for Christmas Is You (1994)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Лариса Долина',
+			song : 'Три белых коня (1982)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Brenda Lee',
+			song : "Rockin’ Around the Christmas Tree (1958)"
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Корни',
+			song : 'С Новым Годом, люди! (2004)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Мумий Тролль',
+			song : 'С Новым Годом, Крошка! (1998)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Блестящие',
+			song : 'Новогодняя песня (2004)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Стекловата',
+			song : 'Новый год (2003)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Стрелки',
+			song : 'С Новым годом! (1998)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Аркадий Хоралов',
+			song : 'Новогодние игрушки (ft Аурика Ротару ft Сени Сон) (1988)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Новые Самоцветы',
+			song : 'Новогодние игрушки (ft Инна Маликова) (2013)'
 		}
 ];
 
