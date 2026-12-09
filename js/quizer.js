@@ -393,6 +393,21 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Taylor Swift',
 			song : 'Christmas Tree Farm (2019)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Ariana Grande',
+			song : 'Santa Tell Me (2014)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Sia',
+			song : 'Snowman (2017)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Mariah Carey',
+			song : 'All I Want for Christmas Is You (1994)'
 		}
 ];
 
