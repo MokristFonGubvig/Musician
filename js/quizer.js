@@ -343,10 +343,12 @@ function load(){
 
 // EN songs
 const en_XXXX_m_icon = [
+	'pop',
 	'pop'
 ];
 
 const EN_XXXX_M_PACK_1 = 1;
+const EN_XXXX_M_PACK_2 = 2;
 
 let en_XXXX_m = [
 		{
@@ -386,10 +388,16 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_1,
 			group : 'John Williams',
 			song : 'Imperial March (1980)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Taylor Swift',
+			song : 'Christmas Tree Farm (2019)'
 		}
 ];
 
 let en_XXXX_m_1 =	en_XXXX_m.filter(item => item.pack == 1);
+let en_XXXX_m_2 =	en_XXXX_m.filter(item => item.pack == 2);
 
 let music = [
 	{
@@ -401,6 +409,10 @@ let music = [
 				{
 					arr: en_XXXX_m_1,
 					name: 'EN XXXXs Male: Musicians'
+				},
+				{
+					arr: en_XXXX_m_2,
+					name: 'EN XXXXs Christmath'
 				}
 			]
 	}
@@ -414,6 +426,7 @@ function map_songs(){
 	$('#mirror').hide();
 	$('#map').hide();
 	$('#package_content').hide();
+	$('#sec_15').show();
 	$('#mapping_content').show();
 	toggleLearn();
 	for(var j=0; j < music.length; j++){
@@ -761,6 +774,7 @@ function back_to_browser(){
 function back_to_current_pack(){
 	back = back_to_browser;
 	$('#mapping_content').hide();
+	$('#sec_15').hide();
 	$('#map').show();
 	package_num(pack_num);
 }
