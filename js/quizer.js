@@ -441,11 +441,6 @@ let en_XXXX_m = [
 		},
 		{
 			pack : EN_XXXX_M_PACK_2,
-			group : 'Стрелки',
-			song : 'С Новым годом! (1998)'
-		},
-		{
-			pack : EN_XXXX_M_PACK_2,
 			group : 'Аркадий Хоралов',
 			song : 'Новогодние игрушки (ft Аурика Ротару ft Сени Сон) (1988)'
 		},
@@ -453,6 +448,11 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Новые Самоцветы',
 			song : 'Новогодние игрушки (ft Инна Маликова) (2013)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Стрелки',
+			song : 'С Новым годом! (1998)'
 		}
 ];
 
