@@ -473,6 +473,31 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Justin Bieber',
 			song : 'Mistletoe (2011)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Руки Вверх',
+			song : 'С Новым годом! (Молодыми) (2017)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Мураками',
+			song : 'Немного счастья (Новогодняя) (2013)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Stevie Wonder',
+			song : 'What Christmas Means to Me (1967)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Алёна Свиридова',
+			song : 'Снежинки (2025)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Валентина Толкунова',
+			song : 'Кабы не было зимы (1984)'
 		}
 ];
 
