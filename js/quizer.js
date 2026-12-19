@@ -498,6 +498,16 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Валентина Толкунова',
 			song : 'Кабы не было зимы (1984)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Vesna305',
+			song : 'Новый год (2020)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Frank Sinatra',
+			song : "Somethin' Stupid (ft Nancy Sinatra) (1967)"
 		}
 ];
 
