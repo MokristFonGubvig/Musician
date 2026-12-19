@@ -453,6 +453,26 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Стрелки',
 			song : 'С Новым годом! (1998)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Vesna305',
+			song : 'Новая новогодняя (2022)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Twenty One Pilots',
+			song : 'Christmas Saves the Year (2020)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Ёлка',
+			song : 'Ёлка новогодняя (2015)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Justin Bieber',
+			song : 'Mistletoe (2011)'
 		}
 ];
 
