@@ -553,6 +553,11 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Train',
 			song : 'Shake Up Christmas (2010)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Katy Perry',
+			song : 'Cozy Little Christmas (2018)'
 		}
 ];
 
