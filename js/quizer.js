@@ -508,6 +508,51 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Frank Sinatra',
 			song : "Somethin' Stupid (ft Nancy Sinatra) (1967)"
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Ленинград',
+			song : 'Начинаем отмечать! (2019)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Лариса Мондрус',
+			song : 'Проснись и пой (1971)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Майя Кристалинская',
+			song : 'А снег идет (1961)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Ассорти',
+			song : 'Динь-Дон (2018)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Dabro',
+			song : 'С новым годом (2015)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Секрет',
+			song : 'Последний час декабря (1987)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Reflex',
+			song : 'Это Новый год! (2003)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Чай Вдвоем',
+			song : 'Новогодний поцелуй (2006)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Train',
+			song : 'Shake Up Christmas (2010)'
 		}
 ];
 
