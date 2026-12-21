@@ -558,6 +558,31 @@ let en_XXXX_m = [
 			pack : EN_XXXX_M_PACK_2,
 			group : 'Katy Perry',
 			song : 'Cozy Little Christmas (2018)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Ella Fitzgerald',
+			song : 'Frosty the Snowman (1960)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Дима Билан',
+			song : 'Новогодняя (Новый Год, с новой строчки) (2004)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Mick Jagger',
+			song : 'Lonely Without You (This Christmas) (ft Joss Stone) (2004)'
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Beach Boys',
+			song : "Santa's Beard (1964)"
+		},
+		{
+			pack : EN_XXXX_M_PACK_2,
+			group : 'Gwen Stefani',
+			song : 'Jingle Bells (2017)'
 		}
 ];
 
@@ -577,7 +602,7 @@ let music = [
 				},
 				{
 					arr: en_XXXX_m_2,
-					name: 'EN XXXXs Christmath'
+					name: 'EN XXXXs Christmas'
 				}
 			]
 	}
